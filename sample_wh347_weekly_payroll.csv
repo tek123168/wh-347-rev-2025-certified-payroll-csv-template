@@ -1,0 +1,4 @@
+worker_name,worker_id_last4,work_classification,mon_st,tue_st,wed_st,thu_st,fri_st,sat_ot,sun_ot,base_rate_usd,fringe_cash_usd,fica_usd,federal_tax_usd,state_tax_usd,other_deductions_usd
+Marcus Rivera,4821,Electrician - Journeyman,8,8,8,8,8,4,0,58.50,14.25,214.52,412.00,138.40,0.00
+Elena Kowalski,9104,Sheet Metal Worker,8,8,8,8,8,0,0,54.00,12.80,174.18,325.00,112.10,45.00
+Devon Brooks,3376,Laborer - Group 2,8,8,8,8,6,0,0,38.75,9.50,119.44,198.50,74.20,0.00
